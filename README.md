@@ -1,6 +1,7 @@
-# Go Product API
+# Go Products API
 
-API REST simples em Go para cadastro e consulta de produtos. Criada para estudo de desenvolvimento backend com Go, arquitetura em camadas e PostgreSQL.
+Projeto destinado a estudos de desenvolvimento backend com Go (Golang), utilizando o framework Gin, PostgreSQL, Docker e arquitetura em camadas.
+
 
 ## Tecnologias
 
